@@ -1,5 +1,19 @@
 [
-  { "name": "GTT Data Solutions Limited", "short": "GTT Data Solutions", "note": "BSE-listed", "logo": "" },
-  { "name": "Pace Automation Limited", "short": "Pace Automation", "note": "MSE-listed", "logo": "" },
-  { "name": "Arvaya Healthcare Limited", "short": "Arvaya Healthcare", "note": "Listed", "logo": "" }
+  {
+    "name": "GTT Data Solutions Limited",
+    "logo": "/assets/img/clients/gtt-data.png"
+  },
+  {
+    "name": "Pace Automation Limited",
+    "logo": "/assets/img/clients/pace-automation.png"
+  },
+  {
+    "name": "Arvaya Healthcare Limited",
+    "logo": "/assets/img/clients/arvaya-healthcare.png"
+  },
+  {
+    "name": "R A Developers",
+    "logo": "/assets/img/clients/ra-developers.png",
+    "tall": true
+  }
 ]

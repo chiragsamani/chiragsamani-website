@@ -28,13 +28,13 @@ bodyClass: home
 
 <section class="tiles" aria-label="Services">
   {% for s in services %}
-  <article class="tile tile-{{ s.tone }}" id="tile-{{ s.id }}">
+  <article class="tile tint-{{ s.tint }}" id="tile-{{ s.id }}">
     <span class="tile-form" aria-hidden="true" style="--len: {{ s.form | length }}">{{ s.form }}</span>
     <div class="tile-body">
       <h2>{{ s.title }}</h2>
       <p>{{ s.line }}</p>
       <div class="tile-links">
-        <a class="btn btn-small {% if s.tone == 'dark' %}btn-light{% else %}btn-primary{% endif %}" href="/services/#{{ s.id }}">Learn more</a>
+        <a class="btn btn-small btn-primary" href="/services/#{{ s.id }}">Learn more</a>
         <a class="link" href="{{ site.whatsapp }}?text={{ ('Hi Chirag & Company, I need help with ' + s.title) | urlencode }}" target="_blank" rel="noopener">Ask a question</a>
       </div>
     </div>
@@ -70,15 +70,12 @@ bodyClass: home
 <section class="section clients">
   <div class="wrap">
     <div class="section-head">
-      <h2>Trusted by listed companies</h2>
-      <p>And by traders, manufacturers, professionals and families across western Maharashtra.</p>
+      <h2>Clients who trust us</h2>
+      <p>From listed companies to builders, traders, manufacturers and families across western Maharashtra.</p>
     </div>
     <ul class="client-row">
       {% for c in clients %}
-      <li class="client">
-        {% if c.logo %}<img src="{{ c.logo }}" alt="{{ c.name }}">{% else %}<span class="client-name">{{ c.short }}</span>{% endif %}
-        <span class="client-note">{{ c.note }}</span>
-      </li>
+      <li class="client"><img src="{{ c.logo }}" alt="{{ c.name }}"{% if c.tall %} class="tall"{% endif %} loading="lazy"></li>
       {% endfor %}
     </ul>
   </div>
@@ -88,9 +85,9 @@ bodyClass: home
   <div class="wrap leader-grid">
     <div class="leader-monogram" aria-hidden="true">CS</div>
     <div class="leader-text">
-      <h2>Boardroom experience, for owner-run businesses.</h2>
-      <p>Chirag & Company is led by Chirag Samani, who has worked in taxation since 2016. He is Chief Financial Officer of Pace Automation Limited and was earlier CFO of GTT Data Solutions Limited.</p>
-      <p>That experience shapes how we work with every client: clear numbers every month, problems raised early, and no surprises at filing time.</p>
+      <h2>Led by Chirag Samani.</h2>
+      <p>Chirag founded the firm and has worked in taxation since 2016. Today he leads a team of 14 handling income tax, GST, accounting, company law and disputes for more than 250 clients.</p>
+      <p>Clear numbers every month, problems raised early, and no surprises at filing time.</p>
       <a class="btn btn-outline" href="/about/">About the firm</a>
     </div>
   </div>
@@ -131,7 +128,7 @@ bodyClass: home
     <p>Send us the notice, the deadline or the question. WhatsApp, call or email, whichever is easiest.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="{{ site.whatsapp }}" target="_blank" rel="noopener">Chat on WhatsApp</a>
-      <a class="btn btn-outline-light" href="{{ site.phoneLink }}">Call {{ site.phoneDisplay }}</a>
+      <a class="btn btn-outline" href="{{ site.phoneLink }}">Call {{ site.phoneDisplay }}</a>
     </div>
     <p class="closing-mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
   </div>

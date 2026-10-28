@@ -18,14 +18,13 @@ permalink: /services/
 </nav>
 
 {% for s in services %}
-{% set tone = "dark" if loop.index0 % 2 else "light" %}
-<section class="service service-{{ tone }}" id="{{ s.id }}">
+<section class="service {% if loop.index0 % 2 %}tint-{{ s.tint }}{% else %}service-plain{% endif %}" id="{{ s.id }}">
   <div class="wrap service-grid">
     <div class="service-intro">
       <span class="service-form" aria-hidden="true">{{ s.form }}</span>
       <h2>{{ s.title }}</h2>
       <p>{{ s.line }}</p>
-      <a class="btn {% if tone == 'dark' %}btn-light{% else %}btn-primary{% endif %}" href="{{ site.whatsapp }}?text={{ ('Hi Chirag & Company, I need help with ' + s.title) | urlencode }}" target="_blank" rel="noopener">Ask us about {{ s.title }}</a>
+      <a class="btn btn-primary" href="{{ site.whatsapp }}?text={{ ('Hi Chirag & Company, I need help with ' + s.title) | urlencode }}" target="_blank" rel="noopener">Ask us about {{ s.title }}</a>
     </div>
     <ul class="service-points">
       {% for p in s.points %}<li>{{ p }}</li>{% endfor %}
@@ -40,7 +39,7 @@ permalink: /services/
     <p>Send us the notice, the deadline or the question. We'll tell you what it needs.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="{{ site.whatsapp }}" target="_blank" rel="noopener">Chat on WhatsApp</a>
-      <a class="btn btn-outline-light" href="/contact/">Send a message</a>
+      <a class="btn btn-outline" href="/contact/">Send a message</a>
     </div>
   </div>
 </section>
