@@ -16,7 +16,7 @@ permalink: /blog/
     {% if collections.posts.length %}
     <div class="post-grid">
       {% for post in collections.posts %}
-      <a class="post-card" href="{{ post.url }}">
+      <a class="post-card" href="{{ post.url }}" data-reveal style="--d: {{ loop.index0 % 3 }}">
         <time datetime="{{ post.date | isoDate }}">{{ post.date | displayDate }}</time>
         <h2>{{ post.data.title }}</h2>
         <p>{{ post.data.description }}</p>

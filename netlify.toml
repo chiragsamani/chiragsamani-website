@@ -5,7 +5,15 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# CSS, JS and images are versioned with ?v=<hash>, so Netlify's default
+# revalidation is enough for them. Fonts never change: cache them for a year.
 [[headers]]
-  for = "/assets/*"
+  for = "/assets/fonts/*"
   [headers.values]
-    Cache-Control = "public, max-age=604800"
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

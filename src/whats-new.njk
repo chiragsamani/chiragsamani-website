@@ -19,9 +19,9 @@ permalink: /whats-new/
     </div>
     <ul class="news-list news-list-full">
       {% for u in updates.items | byDateDesc %}
-      <li class="news-item" data-authority="{{ u.authority | slugify2 }}">
+      <li class="news-item" data-authority="{{ u.authority | slugify2 }}" data-reveal>
         <div class="news-meta"><span class="tag tag-{{ u.authority | slugify2 }}">{{ u.authority }}</span><time datetime="{{ u.date }}">{{ u.date | displayDate }}</time></div>
-        <h3>{{ u.title }}</h3>
+        <h2>{{ u.title }}</h2>
         <p>{{ u.summary }}</p>
         <p class="news-ref">{{ u.ref }}{% if u.kind == "Consultation" %}, open for comments{% endif %}. <a href="{{ u.link }}" target="_blank" rel="noopener">Official source</a></p>
       </li>

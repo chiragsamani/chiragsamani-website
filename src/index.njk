@@ -20,7 +20,7 @@ bodyClass: home
         <a href="/whats-new/">All updates</a>
       </div>
       <ol class="due-list" data-deadlines='{{ deadlines | json }}'>
-        <li class="due-item"><span class="due-date">Loading dates</span></li>
+        {% for d in deadlines | nextDeadlines %}<li class="due-item"><time class="due-date" datetime="{{ d.iso }}">{{ d.label }}</time><span class="due-title">{{ d.title }}</span><span class="due-left{% if d.soon %} soon{% endif %}">{{ d.left }}</span></li>{% endfor %}
       </ol>
     </div>
   </div>
@@ -28,14 +28,14 @@ bodyClass: home
 
 <section class="tiles" aria-label="Services">
   {% for s in services %}
-  <article class="tile tint-{{ s.tint }}" id="tile-{{ s.id }}">
-    <span class="tile-form" aria-hidden="true" style="--len: {{ s.form | length }}">{{ s.form }}</span>
+  <article class="tile tint-{{ s.tint }}" id="tile-{{ s.id }}" data-reveal="scale" style="--d: {{ loop.index0 % 2 }}">
+    <span class="tile-form" aria-hidden="true" data-form="{{ s.form }}" data-parallax style="--len: {{ s.form | length }}"></span>
     <div class="tile-body">
       <h2>{{ s.title }}</h2>
       <p>{{ s.line }}</p>
       <div class="tile-links">
-        <a class="btn btn-small btn-primary" href="/services/#{{ s.id }}">Learn more</a>
-        <a class="link" href="{{ site.whatsapp }}?text={{ ('Hi Chirag & Company, I need help with ' + s.title) | urlencode }}" target="_blank" rel="noopener">Ask a question</a>
+        <a class="btn btn-small btn-primary" href="/services/#{{ s.id }}">Learn more<span class="sr-only"> about {{ s.title }}</span></a>
+        <a class="link" href="{{ site.whatsapp }}?text={{ ('Hi Chirag & Company, I need help with ' + s.title) | urlencode }}" target="_blank" rel="noopener">Ask a question<span class="sr-only"> about {{ s.title }}</span></a>
       </div>
     </div>
   </article>
@@ -44,38 +44,38 @@ bodyClass: home
 
 <section class="statement">
   <div class="wrap narrow">
-    <p>Ten years in practice. 250+ clients. A team of 14 who know your file before you call.</p>
+    <p data-words>Ten years in practice. 250+ clients. A team of 14 who know your file before you call.</p>
   </div>
 </section>
 
 <section class="section news">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <h2>What's new</h2>
       <p>Circulars and deadlines that affect your business, each explained in a line.</p>
     </div>
     <ul class="news-list">
       {% for u in updates.items | byDateDesc | limit(4) %}
-      <li class="news-item">
+      <li class="news-item" data-reveal style="--d: {{ loop.index0 % 2 }}">
         <div class="news-meta"><span class="tag tag-{{ u.authority | slugify2 }}">{{ u.authority }}</span><time datetime="{{ u.date }}">{{ u.date | displayDate }}</time></div>
         <h3><a href="{{ u.link }}" target="_blank" rel="noopener">{{ u.title }}</a></h3>
         <p>{{ u.summary }}</p>
       </li>
       {% endfor %}
     </ul>
-    <p class="center"><a class="btn btn-outline" href="/whats-new/">See all updates</a></p>
+    <p class="center" data-reveal><a class="btn btn-outline" href="/whats-new/">See all updates</a></p>
   </div>
 </section>
 
 <section class="section clients">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <h2>Clients who trust us</h2>
       <p>From listed companies to builders, traders, manufacturers and families across western Maharashtra.</p>
     </div>
     <ul class="client-row">
       {% for c in clients %}
-      <li class="client"><img src="{{ c.logo }}" alt="{{ c.name }}"{% if c.tall %} class="tall"{% endif %} loading="lazy"></li>
+      <li class="client" data-reveal style="--d: {{ loop.index0 }}"><img src="{{ c.logo | v }}" alt="{{ c.name }}" width="{{ c.w }}" height="{{ c.h }}"{% if c.tall %} class="tall"{% endif %} loading="lazy" decoding="async"></li>
       {% endfor %}
     </ul>
   </div>
@@ -83,8 +83,8 @@ bodyClass: home
 
 <section class="leader">
   <div class="wrap leader-grid">
-    <div class="leader-monogram" aria-hidden="true">CS</div>
-    <div class="leader-text">
+    <div class="leader-monogram" aria-hidden="true" data-reveal="scale">CS</div>
+    <div class="leader-text" data-reveal style="--d: 1">
       <h2>Led by Chirag Samani.</h2>
       <p>Chirag founded the firm and has worked in taxation since 2016. Today he leads a team of 14 handling income tax, GST, accounting, company law and disputes for more than 250 clients.</p>
       <p>Clear numbers every month, problems raised early, and no surprises at filing time.</p>
@@ -94,7 +94,7 @@ bodyClass: home
 </section>
 
 <section class="section reviews">
-  <div class="wrap narrow center">
+  <div class="wrap narrow center" data-reveal>
     <h2>Our clients say it better.</h2>
     <p>Read what clients have written about working with us on Google.</p>
     <a class="btn btn-primary" href="{{ site.mapsLink }}" target="_blank" rel="noopener">Read Google reviews</a>
@@ -104,13 +104,13 @@ bodyClass: home
 {% if collections.posts.length %}
 <section class="section blog-teaser">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <h2>From the blog</h2>
       <p>Practical notes on tax and compliance, written by our team.</p>
     </div>
     <div class="post-grid">
       {% for post in collections.posts | limit(3) %}
-      <a class="post-card" href="{{ post.url }}">
+      <a class="post-card" href="{{ post.url }}" data-reveal style="--d: {{ loop.index0 }}">
         <time datetime="{{ post.date | isoDate }}">{{ post.date | displayDate }}</time>
         <h3>{{ post.data.title }}</h3>
         <p>{{ post.data.description }}</p>
@@ -123,7 +123,7 @@ bodyClass: home
 {% endif %}
 
 <section class="closing">
-  <div class="wrap narrow center">
+  <div class="wrap narrow center" data-reveal>
     <h2>Talk to us.</h2>
     <p>Send us the notice, the deadline or the question. WhatsApp, call or email, whichever is easiest.</p>
     <div class="hero-actions">

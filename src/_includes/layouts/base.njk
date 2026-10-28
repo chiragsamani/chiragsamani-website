@@ -11,12 +11,10 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta name="theme-color" content="#ffffff">
-  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <meta name="color-scheme" content="light">
+  <script>try{if(localStorage.getItem("scheme")==="dark")document.documentElement.setAttribute("data-scheme","dark")}catch(e){}</script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | v }}">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,6 +36,6 @@
     {{ content | safe }}
   </main>
   {% include "partials/footer.njk" %}
-  <script src="/assets/js/site.js" defer></script>
+  <script src="{{ '/assets/js/site.js' | v }}" defer></script>
 </body>
 </html>

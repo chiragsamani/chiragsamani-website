@@ -20,13 +20,13 @@ permalink: /services/
 {% for s in services %}
 <section class="service {% if loop.index0 % 2 %}tint-{{ s.tint }}{% else %}service-plain{% endif %}" id="{{ s.id }}">
   <div class="wrap service-grid">
-    <div class="service-intro">
-      <span class="service-form" aria-hidden="true">{{ s.form }}</span>
+    <div class="service-intro" data-reveal>
+      <span class="service-form" aria-hidden="true" data-form="{{ s.form }}"></span>
       <h2>{{ s.title }}</h2>
       <p>{{ s.line }}</p>
       <a class="btn btn-primary" href="{{ site.whatsapp }}?text={{ ('Hi Chirag & Company, I need help with ' + s.title) | urlencode }}" target="_blank" rel="noopener">Ask us about {{ s.title }}</a>
     </div>
-    <ul class="service-points">
+    <ul class="service-points" data-reveal style="--d: 1">
       {% for p in s.points %}<li>{{ p }}</li>{% endfor %}
     </ul>
   </div>
@@ -34,7 +34,7 @@ permalink: /services/
 {% endfor %}
 
 <section class="closing">
-  <div class="wrap narrow center">
+  <div class="wrap narrow center" data-reveal>
     <h2>Not sure where your work fits?</h2>
     <p>Send us the notice, the deadline or the question. We'll tell you what it needs.</p>
     <div class="hero-actions">

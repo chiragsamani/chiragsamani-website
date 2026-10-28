@@ -13,14 +13,14 @@ permalink: /contact/
 
 <section class="section">
   <div class="wrap contact-grid">
-    <div class="contact-ways">
+    <div class="contact-ways" data-reveal>
       <a class="way" href="{{ site.whatsapp }}" target="_blank" rel="noopener"><span class="way-label">WhatsApp</span><span class="way-value">{{ site.phoneDisplay }}</span></a>
       <a class="way" href="{{ site.phoneLink }}"><span class="way-label">Call</span><span class="way-value">{{ site.phoneDisplay }}</span></a>
       <a class="way" href="mailto:{{ site.email }}"><span class="way-label">Email</span><span class="way-value">{{ site.email }}</span></a>
       <a class="way" href="{{ site.mapsLink }}" target="_blank" rel="noopener"><span class="way-label">Office</span><span class="way-value">{{ site.city }}. Get directions</span></a>
     </div>
 
-    <form class="form" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-website">
+    <form class="form" data-reveal style="--d: 1" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-website">
       <input type="hidden" name="form-name" value="contact">
       <p class="hidden"><label>Leave this empty <input name="company-website"></label></p>
       <h2>Send a message</h2>
