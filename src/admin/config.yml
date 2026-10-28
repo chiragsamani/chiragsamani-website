@@ -1,0 +1,46 @@
+backend:
+  name: github
+  repo: chiragsamani/chiragsamani-website
+  branch: main
+
+site_url: https://chiragsamani.com
+display_url: https://chiragsamani.com
+logo_url: /favicon.svg
+media_folder: src/assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: blog
+    label: Blog posts
+    label_singular: Blog post
+    folder: src/blog/posts
+    create: true
+    slug: "{{slug}}"
+    preview_path: "blog/{{slug}}/"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Short summary (shown on the blog page), name: description, widget: text }
+      - { label: Publish date, name: date, widget: datetime, date_format: "DD MMM YYYY", time_format: false, format: "YYYY-MM-DD" }
+      - { label: Author, name: author, widget: string, default: "Chirag Samani" }
+      - { label: Article, name: body, widget: markdown }
+
+  - name: updates
+    label: What's New
+    files:
+      - name: updates
+        label: Circulars and updates
+        file: src/_data/updates.json
+        fields:
+          - { label: Last checked, name: lastChecked, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+          - label: Updates
+            name: items
+            widget: list
+            summary: "{{fields.date}}  {{fields.authority}}  {{fields.title}}"
+            fields:
+              - { label: Authority, name: authority, widget: select, options: ["GST", "Income Tax", "MCA / ROC", "SEBI / BSE"] }
+              - { label: Type, name: kind, widget: select, options: ["Circular", "Notification", "General Circular", "Notice", "Consultation"] }
+              - { label: Reference number, name: ref, widget: string }
+              - { label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+              - { label: Headline, name: title, widget: string }
+              - { label: One-line summary, name: summary, widget: text }
+              - { label: Official link, name: link, widget: string }

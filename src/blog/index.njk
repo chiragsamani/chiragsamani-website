@@ -1,0 +1,31 @@
+---
+layout: layouts/base.njk
+title: Blog
+description: "Practical notes on GST, income tax and company compliance from Chirag & Company, Sangli."
+permalink: /blog/
+---
+<section class="page-hero">
+  <div class="wrap narrow center">
+    <h1>Blog.</h1>
+    <p class="hero-sub">Practical notes on tax and compliance, written by our team.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {% if collections.posts.length %}
+    <div class="post-grid">
+      {% for post in collections.posts %}
+      <a class="post-card" href="{{ post.url }}">
+        <time datetime="{{ post.date | isoDate }}">{{ post.date | displayDate }}</time>
+        <h2>{{ post.data.title }}</h2>
+        <p>{{ post.data.description }}</p>
+        <span class="link">Read article</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="center">No articles yet. Check back soon.</p>
+    {% endif %}
+  </div>
+</section>

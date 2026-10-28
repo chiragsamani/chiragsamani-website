@@ -1,0 +1,44 @@
+---
+layout: layouts/base.njk
+title: Contact
+description: "Call, WhatsApp or email Chirag & Company, Sangli. +91 81492 44477."
+permalink: /contact/
+---
+<section class="page-hero">
+  <div class="wrap narrow center">
+    <h1>Talk to us.</h1>
+    <p class="hero-sub">WhatsApp is the quickest way to reach us.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <div class="contact-ways">
+      <a class="way" href="{{ site.whatsapp }}" target="_blank" rel="noopener"><span class="way-label">WhatsApp</span><span class="way-value">{{ site.phoneDisplay }}</span></a>
+      <a class="way" href="{{ site.phoneLink }}"><span class="way-label">Call</span><span class="way-value">{{ site.phoneDisplay }}</span></a>
+      <a class="way" href="mailto:{{ site.email }}"><span class="way-label">Email</span><span class="way-value">{{ site.email }}</span></a>
+      <a class="way" href="{{ site.mapsLink }}" target="_blank" rel="noopener"><span class="way-label">Office</span><span class="way-value">{{ site.city }}. Get directions</span></a>
+    </div>
+
+    <form class="form" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-website">
+      <input type="hidden" name="form-name" value="contact">
+      <p class="hidden"><label>Leave this empty <input name="company-website"></label></p>
+      <h2>Send a message</h2>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Phone or WhatsApp<input name="phone" type="tel" required autocomplete="tel"></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>What do you need help with?
+        <select name="service">
+          {% for s in services %}<option>{{ s.title }}</option>{% endfor %}
+          <option>Something else</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" rows="5" placeholder="Deadline, notice details or your question"></textarea></label>
+      <button class="btn btn-primary" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+
+<section class="map">
+  <iframe title="Chirag & Company on Google Maps" src="{{ site.mapEmbed }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>

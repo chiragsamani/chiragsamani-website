@@ -1,0 +1,17 @@
+---
+layout: layouts/base.njk
+---
+<article class="article">
+  <header class="article-head wrap narrow">
+    <p class="article-meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | displayDate }}</time>, by {{ author or "Chirag Samani" }}</p>
+    <h1>{{ title }}</h1>
+    {% if description %}<p class="hero-sub">{{ description }}</p>{% endif %}
+  </header>
+  <div class="prose wrap narrow">
+    {{ content | safe }}
+  </div>
+  <footer class="article-foot wrap narrow">
+    <p>Have a question about this? <a href="{{ site.whatsapp }}?text={{ ('Hi, I read your article: ' + title) | urlencode }}" target="_blank" rel="noopener">Ask us on WhatsApp</a>.</p>
+    <p><a href="/blog/">All articles</a></p>
+  </footer>
+</article>

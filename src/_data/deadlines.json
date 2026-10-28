@@ -1,0 +1,14 @@
+{
+  "monthly": [
+    { "day": 7, "title": "TDS and TCS deposit for last month" },
+    { "day": 11, "title": "GSTR-1 for monthly filers" },
+    { "day": 20, "title": "GSTR-3B for monthly filers" }
+  ],
+  "fixed": [
+    { "date": "2026-11-21", "title": "Income tax return, audit cases (AY 2026-27)" },
+    { "date": "2026-12-15", "title": "Advance tax, third instalment" },
+    { "date": "2026-12-31", "title": "AOC-4 for FY 2025-26, extended date" },
+    { "date": "2027-01-31", "title": "MGT-7 and MGT-7A for FY 2025-26, extended date" },
+    { "date": "2027-03-15", "title": "Advance tax, final instalment" }
+  ]
+}

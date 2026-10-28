@@ -1,0 +1,17 @@
+<header class="nav" id="top">
+  <div class="nav-inner">
+    {% include "partials/logo.njk" %}
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+      <span class="sr-only">Menu</span>
+      <span class="bar bar-1"></span><span class="bar bar-2"></span>
+    </button>
+    <nav id="nav-links" class="nav-links" aria-label="Main">
+      <a href="/services/" {% if page.url == "/services/" %}aria-current="page"{% endif %}>Services</a>
+      <a href="/whats-new/" {% if page.url == "/whats-new/" %}aria-current="page"{% endif %}>What's New</a>
+      <a href="/blog/" {% if "/blog/" in page.url %}aria-current="page"{% endif %}>Blog</a>
+      <a href="/about/" {% if page.url == "/about/" %}aria-current="page"{% endif %}>About</a>
+      <a href="/contact/" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact</a>
+      <a class="nav-cta" href="{{ site.whatsapp }}" target="_blank" rel="noopener">WhatsApp us</a>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,32 @@
+---
+layout: layouts/base.njk
+title: What's New
+description: "Latest GST, Income Tax, MCA and SEBI circulars and deadlines, explained in plain language by Chirag & Company."
+permalink: /whats-new/
+---
+<section class="page-hero">
+  <div class="wrap narrow center">
+    <h1>What's new.</h1>
+    <p class="hero-sub">The latest circulars and notifications from CBIC, CBDT, MCA and SEBI, each explained in a line. Last checked {{ updates.lastChecked | displayDate }}.</p>
+  </div>
+</section>
+
+<section class="section news-page">
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filter updates">
+      <button class="chip" aria-pressed="true" data-filter="all">All</button>
+      {% for a in updates.items | authorities %}<button class="chip" aria-pressed="false" data-filter="{{ a | slugify2 }}">{{ a }}</button>{% endfor %}
+    </div>
+    <ul class="news-list news-list-full">
+      {% for u in updates.items | byDateDesc %}
+      <li class="news-item" data-authority="{{ u.authority | slugify2 }}">
+        <div class="news-meta"><span class="tag tag-{{ u.authority | slugify2 }}">{{ u.authority }}</span><time datetime="{{ u.date }}">{{ u.date | displayDate }}</time></div>
+        <h3>{{ u.title }}</h3>
+        <p>{{ u.summary }}</p>
+        <p class="news-ref">{{ u.ref }}{% if u.kind == "Consultation" %}, open for comments{% endif %}. <a href="{{ u.link }}" target="_blank" rel="noopener">Official source</a></p>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="note">Summaries are for general awareness. Read the official text, or ask us, before acting on any change.</p>
+  </div>
+</section>

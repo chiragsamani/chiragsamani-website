@@ -1,0 +1,86 @@
+[
+  {
+    "id": "income-tax",
+    "title": "Income Tax",
+    "line": "Returns, planning and scrutiny for individuals, firms and companies.",
+    "form": "ITR",
+    "tone": "light",
+    "points": [
+      "Income tax returns for individuals, HUFs, firms, LLPs, companies and trusts",
+      "Tax planning before the year closes, not after",
+      "Advance tax, TDS and TCS returns and certificates",
+      "Replies to notices, scrutiny assessments and rectifications",
+      "Transition support for the Income-tax Act, 2025 and the 2026 Rules"
+    ]
+  },
+  {
+    "id": "gst",
+    "title": "GST",
+    "line": "Registration, monthly returns, reconciliation, refunds and notices.",
+    "form": "GSTR-3B",
+    "tone": "dark",
+    "points": [
+      "New registrations, amendments, cancellation and revocation",
+      "GSTR-1, GSTR-3B, annual return and reconciliation statement",
+      "Input tax credit matching with GSTR-2B and vendor follow-up",
+      "Export and inverted-duty refunds",
+      "Replies to ASMT-10, DRC-01 and audit observations"
+    ]
+  },
+  {
+    "id": "accounting",
+    "title": "Accounting & Audit Support",
+    "line": "Books kept every month, finalised on time, ready for your auditor.",
+    "form": "3CD",
+    "tone": "dark",
+    "points": [
+      "Bookkeeping in Tally with monthly closing and bank reconciliation",
+      "Party balance confirmations and ledger clean-up",
+      "Financial statements in Schedule III format",
+      "Tax audit working papers and Form 3CD schedules, certified by an independent Chartered Accountant",
+      "Monthly MIS so you see profit and cash before the year ends"
+    ]
+  },
+  {
+    "id": "company",
+    "title": "Company & LLP Compliance",
+    "line": "Incorporation, annual filings and every ROC form in between.",
+    "form": "AOC-4",
+    "tone": "light",
+    "points": [
+      "Private limited company, LLP and partnership firm formation",
+      "Annual filings: AOC-4, MGT-7, LLP Form 8 and Form 11",
+      "Director KYC, share allotments, changes in directors and registered office",
+      "Statutory registers, minutes and board resolutions",
+      "Partnership deeds, MOUs and business agreements"
+    ]
+  },
+  {
+    "id": "cfo",
+    "title": "CFO & Listed Company Advisory",
+    "line": "Board reporting, SEBI compliance, fundraising and finance leadership.",
+    "form": "LODR",
+    "tone": "light",
+    "points": [
+      "Part-time CFO for growing businesses",
+      "Quarterly results, board packs and audit committee support",
+      "SEBI LODR disclosures and stock exchange filings",
+      "Rights issues, preferential allotments and valuation support",
+      "Budgets, cash-flow forecasts and lender reporting"
+    ]
+  },
+  {
+    "id": "disputes",
+    "title": "Tax & Legal Disputes",
+    "line": "Notices, appeals and representation, with civil and commercial matters handled by our legal team.",
+    "form": "APL-01",
+    "tone": "dark",
+    "points": [
+      "GST and income tax show cause notice replies",
+      "First appeals and tribunal appeals",
+      "Representation before tax authorities",
+      "Civil and commercial suits, recovery matters and MSME delayed-payment claims",
+      "Legal notices, agreements and documentation"
+    ]
+  }
+]

@@ -1,0 +1,138 @@
+---
+layout: layouts/base.njk
+description: "Income tax, GST, company law and tax disputes for 250+ businesses in Sangli and beyond. In practice since 2016."
+bodyClass: home
+---
+<section class="hero">
+  <div class="wrap hero-inner">
+    <h1>Tax and compliance, handled.</h1>
+    <p class="hero-sub">Income tax, GST, company law and disputes for 250+ businesses in Sangli and beyond. In practice since 2016.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ site.whatsapp }}?text={{ 'Hi Chirag & Company, I would like help with ' | urlencode }}" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <a class="btn btn-link" href="/services/">Explore services</a>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="due" aria-labelledby="due-head">
+      <div class="due-head">
+        <h2 id="due-head">Due next</h2>
+        <a href="/whats-new/">All updates</a>
+      </div>
+      <ol class="due-list" data-deadlines='{{ deadlines | json }}'>
+        <li class="due-item"><span class="due-date">Loading dates</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="tiles" aria-label="Services">
+  {% for s in services %}
+  <article class="tile tile-{{ s.tone }}" id="tile-{{ s.id }}">
+    <span class="tile-form" aria-hidden="true" style="--len: {{ s.form | length }}">{{ s.form }}</span>
+    <div class="tile-body">
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.line }}</p>
+      <div class="tile-links">
+        <a class="btn btn-small {% if s.tone == 'dark' %}btn-light{% else %}btn-primary{% endif %}" href="/services/#{{ s.id }}">Learn more</a>
+        <a class="link" href="{{ site.whatsapp }}?text={{ ('Hi Chirag & Company, I need help with ' + s.title) | urlencode }}" target="_blank" rel="noopener">Ask a question</a>
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</section>
+
+<section class="statement">
+  <div class="wrap narrow">
+    <p>Ten years in practice. 250+ clients. A team of 14 who know your file before you call.</p>
+  </div>
+</section>
+
+<section class="section news">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What's new</h2>
+      <p>Circulars and deadlines that affect your business, each explained in a line.</p>
+    </div>
+    <ul class="news-list">
+      {% for u in updates.items | byDateDesc | limit(4) %}
+      <li class="news-item">
+        <div class="news-meta"><span class="tag tag-{{ u.authority | slugify2 }}">{{ u.authority }}</span><time datetime="{{ u.date }}">{{ u.date | displayDate }}</time></div>
+        <h3><a href="{{ u.link }}" target="_blank" rel="noopener">{{ u.title }}</a></h3>
+        <p>{{ u.summary }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="center"><a class="btn btn-outline" href="/whats-new/">See all updates</a></p>
+  </div>
+</section>
+
+<section class="section clients">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Trusted by listed companies</h2>
+      <p>And by traders, manufacturers, professionals and families across western Maharashtra.</p>
+    </div>
+    <ul class="client-row">
+      {% for c in clients %}
+      <li class="client">
+        {% if c.logo %}<img src="{{ c.logo }}" alt="{{ c.name }}">{% else %}<span class="client-name">{{ c.short }}</span>{% endif %}
+        <span class="client-note">{{ c.note }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="leader">
+  <div class="wrap leader-grid">
+    <div class="leader-monogram" aria-hidden="true">CS</div>
+    <div class="leader-text">
+      <h2>Boardroom experience, for owner-run businesses.</h2>
+      <p>Chirag & Company is led by Chirag Samani, who has worked in taxation since 2016. He is Chief Financial Officer of Pace Automation Limited and was earlier CFO of GTT Data Solutions Limited.</p>
+      <p>That experience shapes how we work with every client: clear numbers every month, problems raised early, and no surprises at filing time.</p>
+      <a class="btn btn-outline" href="/about/">About the firm</a>
+    </div>
+  </div>
+</section>
+
+<section class="section reviews">
+  <div class="wrap narrow center">
+    <h2>Our clients say it better.</h2>
+    <p>Read what clients have written about working with us on Google.</p>
+    <a class="btn btn-primary" href="{{ site.mapsLink }}" target="_blank" rel="noopener">Read Google reviews</a>
+  </div>
+</section>
+
+{% if collections.posts.length %}
+<section class="section blog-teaser">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>From the blog</h2>
+      <p>Practical notes on tax and compliance, written by our team.</p>
+    </div>
+    <div class="post-grid">
+      {% for post in collections.posts | limit(3) %}
+      <a class="post-card" href="{{ post.url }}">
+        <time datetime="{{ post.date | isoDate }}">{{ post.date | displayDate }}</time>
+        <h3>{{ post.data.title }}</h3>
+        <p>{{ post.data.description }}</p>
+        <span class="link">Read article</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="closing">
+  <div class="wrap narrow center">
+    <h2>Talk to us.</h2>
+    <p>Send us the notice, the deadline or the question. WhatsApp, call or email, whichever is easiest.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ site.whatsapp }}" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <a class="btn btn-outline-light" href="{{ site.phoneLink }}">Call {{ site.phoneDisplay }}</a>
+    </div>
+    <p class="closing-mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </div>
+</section>

@@ -1,0 +1,46 @@
+---
+layout: layouts/base.njk
+title: Services
+description: "Income tax, GST, accounting, company and LLP compliance, CFO advisory and tax and legal disputes."
+permalink: /services/
+---
+<section class="page-hero">
+  <div class="wrap narrow center">
+    <h1>Everything your business files, in one place.</h1>
+    <p class="hero-sub">Six practice areas, one team that sees the whole picture of your tax and compliance.</p>
+  </div>
+</section>
+
+<nav class="jump" aria-label="Services on this page">
+  <div class="wrap jump-inner">
+    {% for s in services %}<a href="#{{ s.id }}">{{ s.title }}</a>{% endfor %}
+  </div>
+</nav>
+
+{% for s in services %}
+{% set tone = "dark" if loop.index0 % 2 else "light" %}
+<section class="service service-{{ tone }}" id="{{ s.id }}">
+  <div class="wrap service-grid">
+    <div class="service-intro">
+      <span class="service-form" aria-hidden="true">{{ s.form }}</span>
+      <h2>{{ s.title }}</h2>
+      <p>{{ s.line }}</p>
+      <a class="btn {% if tone == 'dark' %}btn-light{% else %}btn-primary{% endif %}" href="{{ site.whatsapp }}?text={{ ('Hi Chirag & Company, I need help with ' + s.title) | urlencode }}" target="_blank" rel="noopener">Ask us about {{ s.title }}</a>
+    </div>
+    <ul class="service-points">
+      {% for p in s.points %}<li>{{ p }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{% endfor %}
+
+<section class="closing">
+  <div class="wrap narrow center">
+    <h2>Not sure where your work fits?</h2>
+    <p>Send us the notice, the deadline or the question. We'll tell you what it needs.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ site.whatsapp }}" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <a class="btn btn-outline-light" href="/contact/">Send a message</a>
+    </div>
+  </div>
+</section>

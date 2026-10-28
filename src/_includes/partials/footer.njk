@@ -1,0 +1,39 @@
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2 class="footer-head">Services</h2>
+        <ul>
+          {% for s in services %}<li><a href="/services/#{{ s.id }}">{{ s.title }}</a></li>{% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-head">Stay current</h2>
+        <ul>
+          <li><a href="/whats-new/">What's New</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-head">The firm</h2>
+        <ul>
+          <li><a href="/about/">About us</a></li>
+          <li><a href="{{ site.mapsLink }}" target="_blank" rel="noopener">Google reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-head">Contact</h2>
+        <ul>
+          <li><a href="{{ site.phoneLink }}">{{ site.phoneDisplay }}</a></li>
+          <li><a href="{{ site.whatsapp }}" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          <li><a href="{{ site.mapsLink }}" target="_blank" rel="noopener">{{ site.city }}</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fineprint">
+      <p>Information on this website is general and is not advice for your specific situation. Please speak to us before acting on it. Tax audit reports are certified by independent Chartered Accountants.</p>
+      <p>Copyright © {{ site.year }} Chirag &amp; Company, Sangli. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
