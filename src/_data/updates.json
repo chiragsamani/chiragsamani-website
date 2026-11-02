@@ -1,6 +1,42 @@
 {
-  "lastChecked": "2026-10-28",
+  "lastChecked": "2026-11-02",
   "items": [
+    {
+      "authority": "GST",
+      "kind": "Notification",
+      "ref": "Notification 03/2026-Central Tax (26 Oct 2026), in force 1 Nov 2026",
+      "date": "2026-11-01",
+      "title": "Post-sale discounts can now reduce GST",
+      "summary": "From 1 November, a discount given after the sale reduces taxable value if the supplier issues a credit note and the buyer reverses the matching input tax credit. A prior agreement linked to specific invoices is no longer required. Section 34 now expressly covers credit notes for these discounts.",
+      "link": "https://cbic-gst.gov.in/"
+    },
+    {
+      "authority": "GST",
+      "kind": "Notification",
+      "ref": "Notification 03/2026-Central Tax (26 Oct 2026), in force 1 Nov 2026",
+      "date": "2026-11-01",
+      "title": "90% provisional refund for inverted duty structure",
+      "summary": "Businesses claiming refunds of accumulated credit because inputs are taxed higher than outputs can now get 90% provisionally, as exporters already could. Claims go through risk-based checks before the final order.",
+      "link": "https://cbic-gst.gov.in/"
+    },
+    {
+      "authority": "GST",
+      "kind": "Notification",
+      "ref": "Notification 03/2026-Central Tax (26 Oct 2026), in force 1 Nov 2026",
+      "date": "2026-11-01",
+      "title": "Small export refunds below ₹1,000 now allowed",
+      "summary": "The ₹1,000 minimum no longer applies to refunds of tax paid on goods exported out of India. The limit still applies to other kinds of refund.",
+      "link": "https://cbic-gst.gov.in/"
+    },
+    {
+      "authority": "GST",
+      "kind": "Notification",
+      "ref": "Notification 05/2026-Central Tax (26 Oct 2026), in force 1 Nov 2026",
+      "date": "2026-11-01",
+      "title": "New registration form and cancellation rules",
+      "summary": "A revised REG-01 asks for documents by type of business and premises, allows up to 10 bank accounts, adds a One Person Company option and validates CIN or LLPIN online before an ARN is issued. The rules on amending and cancelling registration have also been replaced, with more changes due on 1 December 2026 and 1 April 2027.",
+      "link": "https://cbic-gst.gov.in/"
+    },
     {
       "authority": "GST",
       "kind": "Circular",
