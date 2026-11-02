@@ -3,8 +3,8 @@ backend:
   repo: chiragsamani/chiragsamani-website
   branch: main
 
-site_url: https://chiragsamani.com
-display_url: https://chiragsamani.com
+site_url: https://www.chiragsamani.com
+display_url: https://www.chiragsamani.com
 logo_url: /favicon.svg
 media_folder: src/assets/uploads
 public_folder: /assets/uploads
