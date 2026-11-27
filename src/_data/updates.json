@@ -1,6 +1,105 @@
 {
-  "lastChecked": "2026-11-02",
+  "lastChecked": "2026-11-27",
   "items": [
+    {
+      "authority": "GST",
+      "kind": "Notification",
+      "ref": "Notification 08/2026-Central Tax (25 Nov 2026), in force 1 Dec 2026",
+      "date": "2026-11-25",
+      "title": "Closing a GST registration becomes automatic",
+      "summary": "From 1 December, when you apply to cancel your registration and all returns are filed and dues paid, the portal cancels it automatically from the date you asked for. The old ₹2.5 lakh monthly tax limit and the condition to file GSTR-10 first are gone. Cases with pending returns or dues still go to an officer, and the final return is still required.",
+      "link": "https://cbic-gst.gov.in/"
+    },
+    {
+      "authority": "GST",
+      "kind": "Notice",
+      "ref": "GSTN Advisory 691 (26 Nov 2026), from 1 Dec 2026",
+      "date": "2026-11-26",
+      "title": "New refund application form from 1 December",
+      "summary": "Refund applications filed from 1 December use a revised RFD-01 with new statements, HSN and rate columns, and two new categories: supplies to merchant exporters, and extra IGST paid when an export price is revised upward. Applications already filed are not affected, but drafts not submitted by 30 November must be started again.",
+      "link": "https://www.gst.gov.in/newsandupdates"
+    },
+    {
+      "authority": "GST",
+      "kind": "Notification",
+      "ref": "Corrigendum G.S.R. 1001(E) (18 Nov 2026) to the CGST (Amendment) Rules, 2026",
+      "date": "2026-11-18",
+      "title": "Refund orders no longer need revalidation in most cases",
+      "summary": "A correction to the October rule changes says refund orders do not need fresh approval from the officer. Payment orders need revalidation only if the refund is not paid in the same financial year. The list of property documents accepted for registration was also corrected.",
+      "link": "https://cbic-gst.gov.in/"
+    },
+    {
+      "authority": "GST",
+      "kind": "Notice",
+      "ref": "GSTN Advisory 688 (17 Nov 2026); Notification 04/2026-Central Tax, in force 1 Jan 2027",
+      "date": "2026-11-17",
+      "title": "E-invoices for reverse-charge purchases and imported services",
+      "summary": "From 1 January 2027, e-invoicing extends to self-invoices for reverse-charge purchases from unregistered sellers and to imports of services. If you issue e-invoices today, ask your billing software provider when this update will be ready.",
+      "link": "https://www.gst.gov.in/newsandupdates"
+    },
+    {
+      "authority": "GST",
+      "kind": "Notice",
+      "ref": "GSTN Advisory 687 (4 Nov 2026), from 1 Jan 2027",
+      "date": "2026-11-04",
+      "title": "E-way bill numbers become 14 digits",
+      "summary": "From 1 January 2027, e-way bill numbers grow from 12 to 14 digits and consolidated e-way bill numbers from 10 to 11. The rules are unchanged, but billing software, transporter apps and Excel trackers must accept the longer numbers.",
+      "link": "https://www.gst.gov.in/newsandupdates"
+    },
+    {
+      "authority": "GST",
+      "kind": "Notice",
+      "ref": "GSTN Advisory 685 (1 Nov 2026)",
+      "date": "2026-11-01",
+      "title": "Composition scheme: new category for service providers",
+      "summary": "Composition applications now have a separate category for persons eligible under section 10(2A), the scheme for small service providers. You choose either this or the existing categories, not both, and you can now change the category through an amendment application.",
+      "link": "https://www.gst.gov.in/newsandupdates"
+    },
+    {
+      "authority": "GST",
+      "kind": "Notification",
+      "ref": "Notifications 04/2026-CT(R), 06/2026-CT and 07/2026-CT (27 Oct 2026), in force 1 Nov 2026",
+      "date": "2026-10-27",
+      "title": "New GST rules for scrap and used cooking oil",
+      "summary": "Registered buyers now pay GST under reverse charge on used cooking oil, plastic scrap, tyre scrap and e-waste bought from unregistered sellers. Sellers of these goods and of metal scrap can no longer avoid registration on that ground. Registered buyers must also deduct 2% GST TDS on such purchases from registered sellers above ₹2.5 lakh.",
+      "link": "https://cbic-gst.gov.in/"
+    },
+    {
+      "authority": "GST",
+      "kind": "Notification",
+      "ref": "Notifications 02/2026 and 03/2026-Central Tax (Rate) (27 Oct 2026), in force 1 Nov 2026",
+      "date": "2026-10-27",
+      "title": "Lower GST on retreaded tractor tyres, isabgol seeds exempt",
+      "summary": "Retreaded tractor tyres now attract 5% GST instead of 18%. Psyllium (isabgol) seeds are now fully exempt. Seaweed-based bio-stimulants are confirmed as fertilisers.",
+      "link": "https://cbic-gst.gov.in/"
+    },
+    {
+      "authority": "GST",
+      "kind": "Circular",
+      "ref": "CBIC Instruction 02/2026-GST (30 Oct 2026)",
+      "date": "2026-10-30",
+      "title": "No GST arrests, fewer e-way bill checks, no notices below ₹10,000",
+      "summary": "Central GST officers have been told to stop arrests under section 69 until the law is amended. Vehicles can be stopped only on specific intelligence with a Joint Commissioner's written approval. No show cause notice is to be issued where the total tax involved across CGST, SGST and IGST is below ₹10,000. State GST officers may need their own instruction.",
+      "link": "https://cbic-gst.gov.in/"
+    },
+    {
+      "authority": "GST",
+      "kind": "Circular",
+      "ref": "Circular 266/12/2026-GST (28 Oct 2026)",
+      "date": "2026-10-28",
+      "title": "Clarity on R&D grants, car leasing, banks and NBFCs",
+      "summary": "A head-of-institution certificate can support the GST exemption for grant-funded research. Road tax, insurance and FASTag recovered in car leasing are part of the taxable value. Banks' internal fund-transfer interest is exempt, while fees an NBFC earns from a bank in co-lending are taxable.",
+      "link": "https://cbic-gst.gov.in/"
+    },
+    {
+      "authority": "GST",
+      "kind": "Circular",
+      "ref": "Circular 265/11/2026-GST (28 Oct 2026)",
+      "date": "2026-10-28",
+      "title": "GST rates clarified for toys, used cars and sublimation paper",
+      "summary": "All toys under heading 9503 are covered: non-electronic toys at 5% and electronic toys at 18%. Sublimation paper is taxed at 18%. Used car dealers on the margin scheme can claim credit on their other expenses, but not on tax paid on the cars they buy.",
+      "link": "https://cbic-gst.gov.in/"
+    },
     {
       "authority": "GST",
       "kind": "Notification",
