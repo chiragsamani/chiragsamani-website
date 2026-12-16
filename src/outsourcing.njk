@@ -1,0 +1,195 @@
+---
+layout: layouts/base.njk
+title: Outsourced accounting for firms in the UK, UAE, Australia and US
+description: "Back-office bookkeeping, VAT returns, year-end working papers and corporate tax workings for accounting firms in the UK, UAE, Australia and the US. A team of 14 in India. You keep the client and the sign-off."
+permalink: /outsourcing/
+markets:
+  - id: uk
+    form: "VAT"
+    tint: sea
+    title: Practices in the UK
+    line: "Our working day starts before the UK wakes up. Work you send in the evening is being prepared before you are back at your desk."
+    points:
+      - Bookkeeping and bank reconciliations
+      - VAT return preparation for Making Tax Digital
+      - Year-end working papers and draft accounts
+      - Corporation tax computations and draft CT600s
+      - Self Assessment return preparation
+      - Payroll processing support
+      - Monthly management accounts
+  - id: uae
+    form: "CT"
+    tint: ivory
+    title: Firms in the UAE
+    line: "India is 1.5 hours ahead of the UAE, so our working day overlaps almost all of yours. You can call us at any point in your day."
+    points:
+      - Bookkeeping to IFRS for mainland and free zone entities
+      - VAT return preparation
+      - Corporate tax computations and return working papers
+      - Month-end reconciliations
+      - Draft financial statements ready for the auditor
+  - id: australia
+    form: "BAS"
+    tint: yellow
+    title: Practices in Australia
+    line: "Our day runs from your mid-afternoon into your evening. Files sent in the morning are picked up the same day."
+    points:
+      - Bookkeeping and bank reconciliations
+      - BAS preparation
+      - Year-end workpapers
+      - Payroll and STP support
+  - id: us
+    form: "CPA"
+    tint: pink
+    title: CPA firms in the US
+    line: "We work while your office is closed. Files sent at close of business are worked on overnight."
+    points:
+      - Bookkeeping and bank reconciliations
+      - Month-end close support
+      - Accounts payable and receivable
+      - Workpapers prepared for your review
+---
+<section class="page-hero">
+  <div class="wrap narrow center">
+    <h1>Extra hands for your accounting firm.</h1>
+    <p class="hero-sub">We prepare the bookkeeping, VAT returns and year-end working papers. You review, sign off and keep the client. A team of 14 in Sangli, India, working inside your own software.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#start">Send us a trial job</a>
+      <a class="btn btn-outline" href="mailto:{{ site.email }}?subject={{ 'Outsourced accounting enquiry' | urlencode }}">Email us</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap facts">
+    <div class="fact" data-reveal><span class="fact-figure">14</span><span class="fact-label">People on the team</span></div>
+    <div class="fact" data-reveal><span class="fact-figure">250+</span><span class="fact-label">Clients served</span></div>
+    <div class="fact" data-reveal><span class="fact-figure">2016</span><span class="fact-label">In practice since</span></div>
+  </div>
+</section>
+
+<section class="section tint-silver">
+  <div class="wrap narrow">
+    <h2 class="h-left" data-reveal>How it works</h2>
+    <dl class="principles">
+      <div data-reveal><dt>You keep the client</dt><dd>We work under your firm's name. Your clients deal with you and never need to hear from us.</dd></div>
+      <div data-reveal><dt>You sign off</dt><dd>We prepare and you review. Returns and accounts are filed by your firm.</dd></div>
+      <div data-reveal><dt>Your software, your logins</dt><dd>We work in the systems your firm already uses, on logins you give us and can switch off at any time.</dd></div>
+      <div data-reveal><dt>Confidentiality first</dt><dd>We sign a confidentiality agreement before you share any client file.</dd></div>
+      <div data-reveal><dt>Start with one job</dt><dd>Send us one file. We quote before we start, and you judge the work before sending more.</dd></div>
+      <div data-reveal><dt>One team on your files</dt><dd>The same people work on your files each month, so they learn your checklists and how each client keeps its books.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<nav class="jump" aria-label="Countries on this page">
+  <div class="wrap jump-inner">
+    {% for m in markets %}<a href="#{{ m.id }}">{{ m.title }}</a>{% endfor %}
+  </div>
+</nav>
+
+{% for m in markets %}
+<section class="service {% if loop.index0 % 2 %}tint-{{ m.tint }}{% else %}service-plain{% endif %}" id="{{ m.id }}">
+  <div class="wrap service-grid">
+    <div class="service-intro" data-reveal>
+      <span class="service-form" aria-hidden="true" data-form="{{ m.form }}"></span>
+      <h2>{{ m.title }}</h2>
+      <p>{{ m.line }}</p>
+      <a class="btn btn-primary" href="#start">Send us a trial job</a>
+    </div>
+    <ul class="service-points" data-reveal style="--d: 1">
+      {% for p in m.points %}<li>{{ p }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{% endfor %}
+
+<section class="section tint-sea">
+  <div class="wrap narrow">
+    <h2 class="h-left" data-reveal>Ways to work with us</h2>
+    <dl class="principles">
+      <div data-reveal><dt>A trial job</dt><dd>One file, quoted in advance. The simplest way to check our quality and turnaround.</dd></div>
+      <div data-reveal><dt>Per job</dt><dd>Send work as it comes in. Each file is quoted before we start.</dd></div>
+      <div data-reveal><dt>A dedicated team member</dt><dd>A named person works only on your firm's files, for a fixed monthly fee.</dd></div>
+      <div data-reveal><dt>Busy-season cover</dt><dd>Extra people for your peak months, such as the UK January deadline or UAE corporate tax filing.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow">
+    <h2 class="h-left" data-reveal>Questions firms ask us</h2>
+    <div class="faq">
+      <details data-reveal><summary>Do you work under our firm's name?</summary><p>Yes. Your clients deal only with you. We do not contact them unless you ask us to.</p></details>
+      <details data-reveal><summary>Who files the returns?</summary><p>Your firm does. We prepare the working papers and draft returns, and your team reviews and submits them.</p></details>
+      <details data-reveal><summary>Which software do you work in?</summary><p>We work in the software your firm already uses. Tell us what you use when you write to us, and we will confirm which of our team has worked on it.</p></details>
+      <details data-reveal><summary>How do you keep client data confidential?</summary><p>We sign a confidentiality agreement before any file is shared. We work on logins you control, and only the people working on your files get access.</p></details>
+      <details data-reveal><summary>What does it cost?</summary><p>Each job is quoted before we start, or you pay a fixed monthly fee for a dedicated team member. Send us a description of the work and we will quote.</p></details>
+      <details data-reveal><summary>How do we start?</summary><p>Fill in the form below or email us with one job you want done. We will reply with a quote and a turnaround date.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section tint-silver" id="start">
+  <div class="wrap contact-grid">
+    <div data-reveal>
+      <h2 class="h-left">Send us a trial job.</h2>
+      <p style="font-size: 19px; color: var(--slate); margin: 0 0 28px;">Tell us what you need done. We reply with a quote and a turnaround date.</p>
+      <div class="contact-ways">
+        <a class="way" href="mailto:{{ site.email }}?subject={{ 'Outsourced accounting enquiry' | urlencode }}"><span class="way-label">Email</span><span class="way-value">{{ site.email }}</span></a>
+        <a class="way" href="{{ site.whatsapp }}?text={{ 'Hi Chirag & Company, I run an accounting firm and would like to discuss outsourcing.' | urlencode }}" target="_blank" rel="noopener"><span class="way-label">WhatsApp or call</span><span class="way-value">{{ site.phoneDisplay }}</span></a>
+      </div>
+    </div>
+
+    <form class="form" data-reveal style="--d: 1" name="outsourcing" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-website">
+      <input type="hidden" name="form-name" value="outsourcing">
+      <p class="hidden"><label>Leave this empty <input name="company-website"></label></p>
+      <h2>Tell us about the work</h2>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Firm name<input name="firm" required autocomplete="organization"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Country
+        <select name="country">
+          <option>United Kingdom</option>
+          <option>United Arab Emirates</option>
+          <option>Australia</option>
+          <option>United States</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Work you want to send<textarea name="message" rows="5" placeholder="For example: VAT returns for 20 clients each quarter, or year-end accounts for 5 limited companies"></textarea></label>
+      <button class="btn btn-primary" type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Outsourced accounting for accounting firms",
+      "serviceType": "Outsourced bookkeeping, VAT return preparation, year-end accounts and corporate tax working papers",
+      "provider": { "@type": "AccountingService", "name": "Chirag & Company", "url": "{{ site.url }}" },
+      "areaServed": [
+        { "@type": "Country", "name": "United Kingdom" },
+        { "@type": "Country", "name": "United Arab Emirates" },
+        { "@type": "Country", "name": "Australia" },
+        { "@type": "Country", "name": "United States" }
+      ],
+      "url": "{{ site.url }}/outsourcing/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do you work under our firm's name?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Your clients deal only with you. We do not contact them unless you ask us to." } },
+        { "@type": "Question", "name": "Who files the returns?", "acceptedAnswer": { "@type": "Answer", "text": "Your firm does. We prepare the working papers and draft returns, and your team reviews and submits them." } },
+        { "@type": "Question", "name": "How do you keep client data confidential?", "acceptedAnswer": { "@type": "Answer", "text": "We sign a confidentiality agreement before any file is shared. We work on logins you control, and only the people working on your files get access." } },
+        { "@type": "Question", "name": "What does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "Each job is quoted before we start, or you pay a fixed monthly fee for a dedicated team member." } },
+        { "@type": "Question", "name": "How do we start?", "acceptedAnswer": { "@type": "Answer", "text": "Fill in the form on this page or email us with one job you want done. We will reply with a quote and a turnaround date." } }
+      ]
+    }
+  ]
+}
+</script>
